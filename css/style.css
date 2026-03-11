@@ -1,0 +1,129 @@
+/* Premium aur clean font - Poppins */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;800&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    /* Advanced Mesh Gradient Background - Bohot hi smooth aur colorful */
+    background-color: #ff9a9e;
+    background-image: radial-gradient(at 40% 20%, #fecfef 0px, transparent 50%),
+                      radial-gradient(at 80% 0%, #ff9a9e 0px, transparent 50%),
+                      radial-gradient(at 0% 50%, #fecfef 0px, transparent 50%),
+                      radial-gradient(at 80% 50%, #a18cd1 0px, transparent 50%),
+                      radial-gradient(at 0% 100%, #fbc2eb 0px, transparent 50%),
+                      radial-gradient(at 80% 100%, #8fd3f4 0px, transparent 50%);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #2d3436;
+}
+
+/* Glassmorphism Effect - Transparent Frosted Glass Card */
+.start_screen, .quiz_screen {
+    background: rgba(255, 255, 255, 0.35); /* Semi-transparent white */
+    backdrop-filter: blur(20px); /* Piche ka background blur karega */
+    -webkit-backdrop-filter: blur(20px); /* For Safari */
+    border: 1px solid rgba(255, 255, 255, 0.6); /* Glass border */
+    box-shadow: 0 25px 45px rgba(0, 0, 0, 0.1);
+    width: 90%;
+    max-width: 450px;
+    padding: 50px 30px;
+    border-radius: 30px;
+    text-align: center;
+}
+
+.quiz_screen {
+    display: none;
+}
+
+.start_screen h1 {
+    font-size: 32px;
+    font-weight: 800;
+    color: #4a4e69;
+    margin-bottom: 30px;
+    text-shadow: 2px 2px 4px rgba(255,255,255,0.5);
+}
+
+/* 3D "Pressable" Start Button */
+#start_game {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    border: none;
+    padding: 16px 45px;
+    font-size: 20px;
+    font-weight: 600;
+    border-radius: 50px;
+    cursor: pointer;
+    box-shadow: 0 10px 20px rgba(118, 75, 162, 0.3), inset 0 -3px 0 rgba(0,0,0,0.2);
+    transition: all 0.2s ease;
+}
+
+/* Button click hone par andar dabega */
+#start_game:active {
+    transform: translateY(3px);
+    box-shadow: 0 5px 10px rgba(118, 75, 162, 0.3), inset 0 -1px 0 rgba(0,0,0,0.2);
+}
+
+/* Score Badge Styling */
+.score {
+    background: rgba(255, 255, 255, 0.7);
+    padding: 10px 25px;
+    border-radius: 20px;
+    font-weight: 600;
+    color: #4a4e69;
+    margin-bottom: 30px;
+    display: inline-block;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+    border: 1px solid rgba(255,255,255,0.8);
+}
+
+#score_value {
+    color: #764ba2;
+    font-size: 20px;
+    font-weight: 800;
+}
+
+.question {
+    font-size: 24px;
+    font-weight: 800;
+    margin-bottom: 35px;
+    color: #22223b;
+    line-height: 1.4;
+}
+
+/* Floating 3D Options */
+.quiz_screen button {
+    display: block;
+    width: 100%;
+    background: rgba(255, 255, 255, 0.8);
+    border: 2px solid rgba(255, 255, 255, 0.9);
+    color: #4a4e69;
+    padding: 16px 20px;
+    margin-bottom: 18px;
+    font-size: 18px;
+    font-weight: 600;
+    border-radius: 20px;
+    cursor: pointer;
+    box-shadow: 0 8px 15px rgba(0, 0, 0, 0.05);
+    transition: all 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
+}
+
+/* Options Hover par upar uthenge */
+.quiz_screen button:hover {
+    background: rgba(255, 255, 255, 1);
+    transform: translateY(-5px); /* Upar ki taraf float */
+    box-shadow: 0 15px 25px rgba(0, 0, 0, 0.1);
+    border-color: #a29bfe;
+    color: #764ba2;
+}
+
+/* JS borders ke liye smooth transition */
+#option1, #option2, #option3, #option4 {
+    transition: border 0.3s ease, background 0.3s ease, transform 0.3s ease, box-shadow 0.3s ease;
+}
